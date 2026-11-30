@@ -170,7 +170,7 @@ h2{margin:0 0 1.5rem;font-weight:500;font-style:italic;font-size:clamp(2rem,7vw,
 .page{position:relative;margin:.4rem 0 2rem;padding:1.1rem 1.35rem 1.5rem;border:1px solid rgba(217,180,90,.55);border-radius:14px;background:linear-gradient(160deg,rgba(36,16,70,.82),rgba(21,10,41,.86));box-shadow:0 10px 28px rgba(5,0,15,.5),inset 0 0 0 4px rgba(11,4,21,.4)}
 .pagetext{font-style:italic;font-size:clamp(1.1rem,4.9vw,1.3rem);line-height:1.8;color:var(--text)}
 .pagehead{display:flex;align-items:center;justify-content:space-between;gap:.8rem;margin:0 0 1.1rem}
-.pagelabel{flex:1;min-width:0;font:500 .7rem/1.4 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.pagelabel{flex:1;min-width:0;display:flex;align-items:center;white-space:nowrap;font:500 .64rem/1.4 var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--gold)}
 .pagecopy{margin-left:auto;padding:.55rem .95rem;border-radius:999px;border:1px solid rgba(217,180,90,.6);background:rgba(11,4,21,.5);color:var(--gold-hi);font:500 .68rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;cursor:pointer}
 .pagecopy:hover{background:rgba(217,180,90,.14)}
 .watch{margin:1.8rem 0 0}
@@ -178,6 +178,19 @@ h2{margin:0 0 1.5rem;font-weight:500;font-style:italic;font-size:clamp(2rem,7vw,
 .watch a:hover{background:rgba(217,180,90,.14);box-shadow:0 0 26px rgba(217,180,90,.22)}
 .endmark{display:flex;justify-content:center;color:var(--gold);margin:2.4rem 0 2rem}
 .endmark svg{width:18px;height:18px}
+.endmark.coin svg{width:26px;height:26px;filter:drop-shadow(0 0 8px rgba(217,180,90,.35))}
+.rule.coinrule{height:auto;display:flex;align-items:center;gap:.8rem;background:none;opacity:1;color:var(--gold)}
+.rule.coinrule svg{flex:none;width:24px;height:24px;filter:drop-shadow(0 0 8px rgba(217,180,90,.35))}
+.rule.coinrule i{flex:1;height:1px;background:linear-gradient(90deg,rgba(217,180,90,.6),transparent)}
+.shot.banner{margin:0 0 2.2rem;align-items:stretch}
+.shot.banner img{width:100%;max-width:none;height:auto}
+.coinbreak{display:flex;align-items:center;gap:.9rem;margin:2.3rem 0 2.5rem;color:var(--gold)}
+.coinbreak i{flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(217,180,90,.55))}
+.coinbreak i:last-child{background:linear-gradient(270deg,transparent,rgba(217,180,90,.55))}
+.coinbreak svg{flex:none;width:28px;height:28px;filter:drop-shadow(0 0 8px rgba(217,180,90,.35))}
+.prose p.coinq{position:relative;padding-left:2.4rem;margin-bottom:1.7rem}
+.prose p.coinq svg{position:absolute;left:0;top:.42em;width:1.5rem;height:1.5rem;color:var(--gold)}
+.pagelabel svg{flex:none;width:1.9em;height:1.9em;margin-right:.55em;color:var(--gold)}
 .pager{display:flex;flex-direction:column;gap:1.2rem;align-items:flex-start;padding-top:1.4rem;border-top:1px solid rgba(217,180,90,.2)}
 .pager .next{text-align:left}
 @media(min-width:560px){.pager{flex-direction:row;justify-content:space-between}.pager .next{text-align:right}}
@@ -207,6 +220,11 @@ footer .ornament{max-width:16rem;margin:0 auto}
     </linearGradient>
     <symbol id="sparkle" viewBox="-10 -10 20 20">
       <path d="M0 -10 Q1.1 -1.1 10 0 Q1.1 1.1 0 10 Q-1.1 1.1 -10 0 Q-1.1 -1.1 0 -10Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="coin" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="10.6" fill="currentColor" fill-opacity=".16" stroke="currentColor" stroke-width="1.3"/>
+      <circle cx="12" cy="12" r="8.3" fill="none" stroke="currentColor" stroke-width=".7" stroke-opacity=".7"/>
+      <path d="M11.76 6.81 A5.2 5.2 0 1 0 16.79 14.03 A4.4 4.4 0 0 1 11.76 6.81Z" fill="currentColor"/>
     </symbol>
     <path id="cres" d="M208.2 72.4 A78 78 0 1 0 269.3 185.8 A66 66 0 1 1 208.2 72.4Z"/>
   </defs>
@@ -641,38 +659,46 @@ You may have seen it happen. You set an intention for money, and a week later yo
 
 Both are true. You asked for some money, and some money is what arrived. The wish was answered at exactly the size it was asked.
 
+***
+
 Money is an object. A coin, a bill, a number in an account. Something you can hold, and something that can stop.
 
 Currency is movement. The word shares its root with *current*, the way a river has a current. It means the flow itself: what comes in, keeps coming, and moves through your life.
 
 Asking for money is asking for an object. Asking for currency is asking for a river. Objects arrive and sit still. Rivers keep moving.
 
+***
+
 So the wording is part of the work. Before you write your intention, read it back the way a very literal genie would, and ask:
 
-Am I asking for an object, or for a flow?
+@ Am I asking for an object, or for a flow?
 *some money* or *a steady flow of currency*
 
-Does it have a direction?
+@ Does it have a direction?
 *increasing*, *growing*, *building*
 
-Does it keep arriving, or stop at one delivery?
+@ Does it keep arriving, or stop at one delivery?
 *every month*, *continues*, *steadily*
 
-Have I left a loophole? A genie loves a loophole.
+@ Have I left a loophole? A genie loves a loophole.
 *in ways that are safe, honest, and good for everyone involved*
 
-Do I know what it's for?
+@ Do I know what it's for?
 *rent, savings, rest, a little joy*
 
 Your first draft will probably be vague. That's normal. Write it down, read it out loud, notice where it wobbles, and write it again. Each version sharpens what you actually want, until the words and the wish are the same size.
 
 Whether you hold magic literally or symbolically, the practice works the same way. You can't aim at something you haven't named.
 
+***
+
 One honest note. Intention is not a substitute for movement. A river still needs a channel: the application sent, the invoice written, the budget made, the skill offered. Write the spell, then move your hands.
+
+***
 
 Here is the one I use. It's short on purpose, so it can be chanted out loud or under your breath. Copy it as it is, or change a few words until it sounds like you.
 
-> # my manifestation quote
+> # @ my manifestation quote
 > a river of currency flows to me,
 > steadily increasing, abundant and free.
 > i am the clear channel for this flow,
@@ -682,7 +708,12 @@ Say it out loud, or write it until your hand knows it. If a line ever feels vagu
 
 You were never asking for pennies. You were just using a smaller word.
 
-ask for the river 🌙`
+ask for the river 🌙`,
+      emblem: "coin",
+      image: "images/currency-post.jpg",
+      imageSlot: "top",
+      imageShape: "wide",
+      imageAlt: "A glowing golden coin resting on a mossy rock beside a moonlit river, with a ribbon of golden light flowing from the coin into the water under a full moon and misty pines."
     },
 
     /* ── placeholder entries below: sample writing, to be replaced ── */
@@ -799,10 +830,20 @@ if you have a water moon, maybe the question isn't *why am i so sensitive?* mayb
   function inline(s) { return esc(s).replace(/\*(.+?)\*/g, "<em>$1</em>"); }
   function paras(body) {
     return body.trim().split(/\n\s*\n/).map(function (p) {
+      if (/^\*\*\*\s*$/.test(p)) {
+        return '<div class="coinbreak" aria-hidden="true"><i></i><svg><use href="#coin"/></svg><i></i></div>';
+      }
+      if (/^@\s/.test(p)) {
+        return '<p class="coinq"><svg aria-hidden="true"><use href="#coin"/></svg>' +
+          p.replace(/^@\s+/, "").split("\n").map(inline).join("<br>") + "</p>";
+      }
       if (/^>/.test(p)) {
         var raw = p.split("\n").map(function (l) { return l.replace(/^>\s?/, ""); });
         var label = /^#\s/.test(raw[0]) ? raw.shift().replace(/^#\s+/, "") : "";
-        return '<div class="page"><div class="pagehead"><span class="pagelabel">' + esc(label) + '</span>' +
+        var lcoin = /^@\s/.test(label);
+        label = label.replace(/^@\s+/, "");
+        return '<div class="page"><div class="pagehead"><span class="pagelabel">' +
+          (lcoin ? '<svg aria-hidden="true"><use href="#coin"/></svg>' : "") + esc(label) + '</span>' +
           '<button type="button" class="pagecopy" data-copy="' + esc(raw.join("\n")) + '">copy</button></div>' +
           '<div class="pagetext">' + raw.map(inline).join("<br>") + "</div></div>";
       }
@@ -902,8 +943,21 @@ if you have a water moon, maybe the question isn't *why am i so sensitive?* mayb
     lead.innerHTML = p.lead ? p.lead.trim().split("\n").map(inline).join("<br>") : "";
     $("#r-body").innerHTML = paras(p.body);
     var fig = $("#r-fig");
+    var top = p.imageSlot === "top";
     fig.hidden = !p.image;
-    fig.className = "shot" + (p.imageShape === "wide" ? " wide" : "");
+    fig.className = "shot" + (p.imageShape === "wide" && !top ? " wide" : "") + (top ? " banner" : "");
+    var bodyEl = $("#r-body");
+    bodyEl.parentNode.insertBefore(fig, top ? bodyEl : $("#r-watch"));
+    var cap = fig.querySelector("figcaption");
+    cap.textContent = p.imageCaption || (top ? "" : "the post, as it appeared on tiktok");
+    cap.hidden = !cap.textContent;
+    var coined = p.emblem === "coin";
+    var rule = document.querySelector("#reader .rule");
+    rule.className = "rule" + (coined ? " coinrule" : "");
+    rule.innerHTML = coined ? '<svg aria-hidden="true"><use href="#coin"/></svg><i></i>' : "";
+    var endm = document.querySelector("#reader .endmark");
+    endm.className = "endmark" + (coined ? " coin" : "");
+    endm.querySelector("use").setAttribute("href", coined ? "#coin" : "#sparkle");
     if (p.image) { $("#r-img").src = p.image; $("#r-img").alt = p.imageAlt || ""; }
     var watch = $("#r-watch");
     watch.hidden = !p.tiktok;
